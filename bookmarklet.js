@@ -1,0 +1,1 @@
+javascript:window.location.href='https://archive.ph/'+window.location.href.split('?')[0];
